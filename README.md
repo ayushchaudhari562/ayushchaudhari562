@@ -82,7 +82,7 @@ A high-throughput, low-latency HTTP ingestion and tiered-read engine built with 
 
 ---
 
-## GitHub Stats
+## GitHub Statss
 
 <div align="center">
 
