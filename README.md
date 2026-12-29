@@ -17,7 +17,7 @@
 
 <img align="right" width="28%" src="./assets/doraemon.png" alt="Doraemon">
 
-  <p src=" https://ayushchaudhari-portfolio.vercel.app/">Portfolio</p>
+  https://ayushchaudhari-portfolio.vercel.app/
 Hi, I'm Ayush, a Computer Science student who enjoys understanding how software works under the hood.
 
 - Currently building **CLUTCH**, a real-time collaborative platform.
