@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Ayush Chaudhary
+# Ayush Chaudhari
 
 ### Computer Science Student | Backend Developer | System Design Enthusiast
 
